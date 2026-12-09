@@ -132,7 +132,7 @@ JOIN UniformPatterns
 
 1\. Open the SQL script in SQL Server Management Studio.
 
-2\. Run the database creation and table creation statements.
+2\. Run the database creation and table creation statements in the build file.
 
 3\. Insert the country, uniform pattern, and adoption records.
 
